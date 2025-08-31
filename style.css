@@ -1,0 +1,142 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f0f0f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #4682b4;
+  padding: 15px 30px;
+}
+
+header .logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  float: right;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.home {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+.home h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.home p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #fff;
+  color: #2575fc;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #f0f0f0;
+}
+
+/* About Section */
+.about p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.profile-photo img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 3px solid #4682b4;
+  margin-top: 20px;
+}
+
+/* Projects */
+.projects a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: 1px solid #2575fc;
+  border-radius: 5px;
+  color: #2575fc;
+  text-decoration: none;
+}
+
+.projects a:hover {
+  background: #2575fc;
+  color: #fff;
+}
+
+/* Achievements */
+.achievements ul {
+  list-style: square inside;
+  max-width: 500px;
+  margin: 20px auto 0;
+  text-align: left;
+}
+
+/* Contact */
+.contact form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  padding: 10px 20px;
+  border: none;
+  background: #2575fc;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #4682b4;
+}
